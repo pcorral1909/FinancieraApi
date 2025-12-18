@@ -1,0 +1,11 @@
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\bin\Debug\net10.0\FinancieraApi.Shared.deps.json
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\bin\Debug\net10.0\FinancieraApi.Shared.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\bin\Debug\net10.0\FinancieraApi.Shared.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\FinancieraApi.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\FinancieraApi.Shared.AssemblyInfoInputs.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\FinancieraApi.Shared.AssemblyInfo.cs
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\FinancieraApi.Shared.csproj.CoreCompileInputs.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\FinancieraApi.Shared.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\refint\FinancieraApi.Shared.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\FinancieraApi.Shared.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Shared\obj\Debug\net10.0\ref\FinancieraApi.Shared.dll

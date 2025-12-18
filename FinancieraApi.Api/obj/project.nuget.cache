@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "aDyCCJsB7VY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PascualEduardoCorral\\documents\\FinancieraApi\\FinancieraApi.Api\\FinancieraApi.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PascualEduardoCorral\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\PascualEduardoCorral\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

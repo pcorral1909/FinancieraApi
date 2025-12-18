@@ -1,0 +1,11 @@
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\bin\Debug\net10.0\FinancieraApi.Domain.deps.json
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\bin\Debug\net10.0\FinancieraApi.Domain.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\bin\Debug\net10.0\FinancieraApi.Domain.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\FinancieraApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\FinancieraApi.Domain.AssemblyInfoInputs.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\FinancieraApi.Domain.AssemblyInfo.cs
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\FinancieraApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\FinancieraApi.Domain.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\refint\FinancieraApi.Domain.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\FinancieraApi.Domain.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Domain\obj\Debug\net10.0\ref\FinancieraApi.Domain.dll

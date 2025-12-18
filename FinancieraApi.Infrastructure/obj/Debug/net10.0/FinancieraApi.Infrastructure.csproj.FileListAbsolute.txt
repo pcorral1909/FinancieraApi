@@ -1,0 +1,17 @@
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Infrastructure.deps.json
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Infrastructure.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Infrastructure.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Domain.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Shared.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Domain.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\bin\Debug\net10.0\FinancieraApi.Shared.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.AssemblyInfo.cs
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\Financie.6F09646B.Up2Date
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\refint\FinancieraApi.Infrastructure.dll
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\FinancieraApi.Infrastructure.pdb
+C:\Users\PascualEduardoCorral\documents\FinancieraApi\FinancieraApi.Infrastructure\obj\Debug\net10.0\ref\FinancieraApi.Infrastructure.dll

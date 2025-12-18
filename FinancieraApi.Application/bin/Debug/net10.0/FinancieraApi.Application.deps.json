@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FinancieraApi.Application/1.0.0": {
+        "dependencies": {
+          "FinancieraApi.Domain": "1.0.0",
+          "FinancieraApi.Shared": "1.0.0"
+        },
+        "runtime": {
+          "FinancieraApi.Application.dll": {}
+        }
+      },
+      "FinancieraApi.Domain/1.0.0": {
+        "runtime": {
+          "FinancieraApi.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "FinancieraApi.Shared/1.0.0": {
+        "runtime": {
+          "FinancieraApi.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FinancieraApi.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FinancieraApi.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FinancieraApi.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
